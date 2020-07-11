@@ -21,4 +21,4 @@ This is the challenge of a language that constructs the very basic of computatio
 ## Pages ##
 
 * Syntax
-    1. [Instructions](https://bitbucket.org/rcmaniac25/l-anguage-ide/wiki/Instructions)
+    1. [Instructions](https://github.com/rcmaniac25/l-anguage-ide/wiki/Instructions)
